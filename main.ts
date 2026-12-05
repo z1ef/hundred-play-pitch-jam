@@ -2,7 +2,7 @@
 //
 // "Keeper of the Last Light": you are the last lighthouse keeper, and
 // the lamp only stays lit if you keep feeding it the things the sea
-// washes up — including, tonight, a piano. The replay hook is concrete:
+// washes up — including, tonight, a piano. The replay hook is that
 // every night brings a different haul, a different storm, and a
 // different ship begging for the light, so no two shifts burn the same
 // way. Small scope, one room, one lamp, one crank — a small team could
